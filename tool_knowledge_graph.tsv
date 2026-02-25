@@ -1,0 +1,835 @@
+Adjustable Wrench	HasFeature	Adjustable jaw opening
+Adjustable Wrench	HasFeature	ergonomic_grip
+Adjustable Wrench	HasFeature	hardened_tip_or_jaws
+Adjustable Wrench	HasFeature	non_slip_handle
+Adjustable Wrench	HasFeature	size_markings
+Adjustable Wrench	HasProperty	non_powered
+Adjustable Wrench	HasProperty	portable
+Adjustable Wrench	HasProperty	repeatable_operation
+Adjustable Wrench	HasProperty	requires_correct_size_fit
+Adjustable Wrench	LocatedIn	Drawer 1 (Assembly & Fastening)
+Adjustable Wrench	MadeOf	Alloy steel
+Adjustable Wrench	UsedFor	Tightening/loosening hex nuts and bolts
+Angle Grinder	HasFeature	aux_handle
+Angle Grinder	HasFeature	guard
+Angle Grinder	HasFeature	High-speed rotating spindle
+Angle Grinder	HasFeature	speed_control_if_applicable
+Angle Grinder	HasFeature	spindle_lock
+Angle Grinder	HasProperty	generates_dust
+Angle Grinder	HasProperty	high_speed_rotation
+Angle Grinder	HasProperty	powered
+Angle Grinder	HasProperty	sparks_possible
+Angle Grinder	LocatedIn	Power Tool Rack C
+Angle Grinder	SafetyNote	Use eye protection and guard
+Angle Grinder	UsedFor	Grinding / deburring
+Angle Grinder	UsedFor	Metal cutting
+Angle Grinder	UsedWith	Cut-off wheel / grinding disc
+Bench Vise	HasFeature	controlled_compression_with_handle
+Bench Vise	HasFeature	hardened_jaw_inserts
+Bench Vise	HasFeature	parallel_jaw_alignment
+Bench Vise	HasFeature	quick_release_if_applicable
+Bench Vise	HasFeature	replaceable_pads
+Bench Vise	HasFeature	swivel_base_if_applicable
+Bench Vise	HasPart	Jaws
+Bench Vise	HasPart	Lead screw
+Bench Vise	HasProperty	applies_clamping_force
+Bench Vise	HasProperty	bench_mounted_or_portable
+Bench Vise	HasProperty	high_clamping_force
+Bench Vise	HasProperty	high_stiffness
+Bench Vise	HasProperty	suitable_for_press_fit_substitution
+Bench Vise	LocatedIn	Fixture & Clamping Shelf D
+Bench Vise	MadeOf	Cast iron or cast steel
+Bench Vise	UsedFor	applying_compressive_force_for_assembly
+Bench Vise	UsedFor	Fixing parts for sawing/filing
+Bench Vise	UsedFor	Holding workpieces
+Bench Vise	UsedFor	holding_parts_for_bearing_installation
+Bench Vise	UsedFor	press_fit_bearings_light_duty
+Box-End Wrench	HasFeature	ergonomic_grip
+Box-End Wrench	HasFeature	hardened_tip_or_jaws
+Box-End Wrench	HasFeature	Ring end for better load distribution
+Box-End Wrench	HasFeature	size_markings
+Box-End Wrench	HasFeature	torque_feedback_if_applicable
+Box-End Wrench	HasProperty	non_powered
+Box-End Wrench	HasProperty	portable
+Box-End Wrench	HasProperty	repeatable_operation
+Box-End Wrench	HasProperty	requires_correct_size_fit
+Box-End Wrench	LocatedIn	Drawer 1 (Assembly & Fastening)
+Box-End Wrench	MadeOf	Alloy steel
+Box-End Wrench	UsedFor	Tightening/loosening hex nuts and bolts
+C-Clamp	HasFeature	adjustable_jaws
+C-Clamp	HasFeature	clamping_pad
+C-Clamp	HasFeature	quick_release_if_applicable
+C-Clamp	HasFeature	screw_clamp_for_controlled_pressure
+C-Clamp	HasFeature	threaded_spindle
+C-Clamp	HasProperty	adjustable_range
+C-Clamp	HasProperty	applies_clamping_force
+C-Clamp	HasProperty	applies_localized_compressive_force
+C-Clamp	HasProperty	bench_mounted_or_portable
+C-Clamp	HasProperty	high_stiffness
+C-Clamp	LocatedIn	Fixture & Clamping Shelf D
+C-Clamp	MadeOf	Carbon steel or ductile iron
+C-Clamp	UsedFor	Fixture positioning aid
+C-Clamp	UsedFor	press_fit_bearings_very_light_duty
+C-Clamp	UsedFor	Temporary clamping
+C-Clamp	UsedFor	temporary_compression_for_assembly
+Center Punch	HasFeature	durable_body
+Center Punch	HasFeature	portable_form_factor
+Center Punch	HasFeature	simple_operation
+Center Punch	HasFeature	standardized_size_if_applicable
+Center Punch	HasProperty	handheld
+Center Punch	HasProperty	portable
+Center Punch	HasProperty	requires_basic_safety
+Center Punch	HasProperty	shop_use
+Center Punch	LocatedIn	Drawer 3 (Marking & Layout)
+Center Punch	MadeOf	Alloy steel
+Center Punch	UsedFor	Marking drill start points
+Center Punch	UsedWith	Hammer
+Claw Hammer	HasFeature	balanced_weight
+Claw Hammer	HasFeature	impact_head
+Claw Hammer	HasFeature	lanyard_hole_if_applicable
+Claw Hammer	HasFeature	replaceable_face_if_applicable
+Claw Hammer	HasProperty	handheld
+Claw Hammer	HasProperty	high_inertia
+Claw Hammer	HasProperty	impact_loading
+Claw Hammer	HasProperty	noise_possible
+Claw Hammer	HasProperty	Steel head
+Claw Hammer	LocatedIn	Tool Board A
+Claw Hammer	UsedFor	Driving nails
+Claw Hammer	UsedFor	Pulling nails
+Claw Hammer	UsedFor	Striking
+Claw Hammer	UsedFor	拔钉子
+Combination Pliers	HasFeature	compound_leverage
+Combination Pliers	HasFeature	locking_mechanism_if_applicable
+Combination Pliers	HasFeature	replaceable_blades_if_applicable
+Combination Pliers	HasFeature	spring_return_if_applicable
+Combination Pliers	HasPart	Cutting edges
+Combination Pliers	HasPart	Jaws
+Combination Pliers	HasProperty	cutting_edge_present
+Combination Pliers	HasProperty	handheld
+Combination Pliers	HasProperty	high_grip_force
+Combination Pliers	HasProperty	portable
+Combination Pliers	LocatedIn	Drawer 1 (Assembly & Fastening)
+Combination Pliers	MadeOf	Alloy steel
+Combination Pliers	UsedFor	Cutting soft metal wire / conductors
+Combination Pliers	UsedFor	Gripping
+Crimping Tool (Terminal Crimper)	HasFeature	consistent_crimp_force
+Crimping Tool (Terminal Crimper)	HasFeature	Crimping dies
+Crimping Tool (Terminal Crimper)	HasFeature	interchangeable_die_sets_if_applicable
+Crimping Tool (Terminal Crimper)	HasFeature	precision_jaws_or_notches
+Crimping Tool (Terminal Crimper)	HasFeature	ratcheting_mechanism_if_applicable
+Crimping Tool (Terminal Crimper)	HasFeature	spring_return_if_applicable
+Crimping Tool (Terminal Crimper)	HasFeature	strain_relief_support
+Crimping Tool (Terminal Crimper)	HasFeature	strip_gauge_or_die_profile
+Crimping Tool (Terminal Crimper)	HasProperty	good_for_field_repairs
+Crimping Tool (Terminal Crimper)	HasProperty	handheld
+Crimping Tool (Terminal Crimper)	HasProperty	portable
+Crimping Tool (Terminal Crimper)	HasProperty	repeatable_connection_quality
+Crimping Tool (Terminal Crimper)	HasProperty	repeatable_operation
+Crimping Tool (Terminal Crimper)	HasProperty	requires_de_energized_circuit
+Crimping Tool (Terminal Crimper)	LocatedIn	Drawer 2 (Electrical Maintenance)
+Crimping Tool (Terminal Crimper)	MadeOf	Alloy steel
+Crimping Tool (Terminal Crimper)	UsedFor	attaching_terminals_for_pcb_headers
+Crimping Tool (Terminal Crimper)	UsedFor	Crimping electrical terminals
+Crimping Tool (Terminal Crimper)	UsedFor	joining_wires_without_solder
+Crimping Tool (Terminal Crimper)	UsedFor	pcb_wire_connection_alternative
+Crimping Tool (Terminal Crimper)	UsedFor	solderless_wire_connection
+Crimping Tool (Terminal Crimper)	UsedWith	Electrical terminals/lugs
+Cut-off Wheel / Grinding Disc	HasFeature	guard
+Cut-off Wheel / Grinding Disc	HasFeature	replaceable_disc_or_pad
+Cut-off Wheel / Grinding Disc	HasFeature	speed_control_if_applicable
+Cut-off Wheel / Grinding Disc	HasFeature	spindle_lock
+Cut-off Wheel / Grinding Disc	HasProperty	high_speed_rotation
+Cut-off Wheel / Grinding Disc	HasProperty	powered
+Cut-off Wheel / Grinding Disc	HasProperty	requires_guarding
+Cut-off Wheel / Grinding Disc	HasProperty	sparks_possible
+Cut-off Wheel / Grinding Disc	LocatedIn	Drawer 5 (Cutting Tools & Consumables)
+Cut-off Wheel / Grinding Disc	MadeOf	Abrasive grains + resin bond
+Cut-off Wheel / Grinding Disc	UsedFor	Cutting/grinding
+Cut-off Wheel / Grinding Disc	UsedWith	Angle Grinder
+Deburring Tool	HasFeature	file_teeth_or_blade
+Deburring Tool	HasFeature	handle_with_guard
+Deburring Tool	HasFeature	multiple_cut_patterns
+Deburring Tool	HasFeature	replaceable_blade_if_applicable
+Deburring Tool	HasPart	Replaceable blade
+Deburring Tool	HasProperty	manual_operation
+Deburring Tool	HasProperty	portable
+Deburring Tool	HasProperty	removes_small_material
+Deburring Tool	HasProperty	requires_workpiece_secured
+Deburring Tool	LocatedIn	Drawer 5 (Cutting Tools & Consumables)
+Deburring Tool	MadeOf	HSS or carbide blade
+Deburring Tool	UsedFor	Deburring edges and holes
+Depth Gauge	HasFeature	fine_adjustment
+Depth Gauge	HasFeature	measurement_scale_or_dial
+Depth Gauge	HasFeature	protective_case
+Depth Gauge	HasFeature	zeroing_function
+Depth Gauge	HasProperty	high_repeatability
+Depth Gauge	HasProperty	precision_instrument
+Depth Gauge	HasProperty	requires_calibration
+Depth Gauge	HasProperty	sensitive_to_shock
+Depth Gauge	LocatedIn	Drawer 4 (Metrology & Inspection)
+Depth Gauge	MadeOf	Stainless steel
+Depth Gauge	Measures	Depth
+Depth Gauge	UsedFor	Slot / hole depth measurement
+Dial Indicator	HasFeature	fine_adjustment
+Dial Indicator	HasFeature	locking_mechanism
+Dial Indicator	HasFeature	measurement_scale_or_dial
+Dial Indicator	HasFeature	protective_case
+Dial Indicator	HasPart	Dial face
+Dial Indicator	HasProperty	high_repeatability
+Dial Indicator	HasProperty	low_force_measurement
+Dial Indicator	HasProperty	precision_instrument
+Dial Indicator	HasProperty	requires_calibration
+Dial Indicator	HasUnit	mm
+Dial Indicator	LocatedIn	Drawer 4 (Metrology & Inspection)
+Dial Indicator	Measures	Displacement (small)
+Dial Indicator	UsedFor	Flatness / concentricity checks (with fixtures)
+Dial Indicator	UsedFor	Runout inspection
+Die	HasFeature	chip_relief_geometry
+Die	HasFeature	cutting_flutes
+Die	HasFeature	drive_square_or_hex
+Die	HasFeature	thread_profile_control
+Die	HasProperty	chip_generating
+Die	HasProperty	high_hardness
+Die	HasProperty	requires_alignment
+Die	HasProperty	wear_prone_cutting_edges
+Die	LocatedIn	Drawer 5 (Cutting Tools & Consumables)
+Die	MadeOf	Tool steel
+Die	UsedFor	External thread cutting
+Die	UsedWith	Die stock (holder)
+Digital Caliper	HasFeature	Digital readout
+Digital Caliper	HasFeature	fine_adjustment
+Digital Caliper	HasFeature	fine_resolution
+Digital Caliper	HasFeature	protective_case
+Digital Caliper	HasFeature	zeroing_function
+Digital Caliper	HasPart	LCD display
+Digital Caliper	HasProperty	high_precision
+Digital Caliper	HasProperty	high_repeatability
+Digital Caliper	HasProperty	requires_calibration
+Digital Caliper	HasProperty	sensitive_to_shock
+Digital Caliper	LocatedIn	Drawer 4 (Metrology & Inspection)
+Digital Caliper	MadeOf	Stainless steel
+Digital Caliper	UsedFor	Depth measurement
+Digital Caliper	UsedFor	Inside diameter measurement
+Digital Caliper	UsedFor	Outside diameter measurement
+Drawer 1 (Assembly & Fastening)	PartOf	Tool Cabinet A
+Drawer 1 (Assembly & Fastening)	StorageType	Drawer
+Drawer 1 (Assembly & Fastening)	StoresCategory	Assembly & Fastening
+Drawer 2 (Electrical Maintenance)	PartOf	Tool Cabinet A
+Drawer 2 (Electrical Maintenance)	StorageType	Drawer
+Drawer 2 (Electrical Maintenance)	StoresCategory	Electrical & Maintenance
+Drawer 3 (Marking & Layout)	PartOf	Tool Cabinet A
+Drawer 3 (Marking & Layout)	StorageType	Drawer
+Drawer 3 (Marking & Layout)	StoresCategory	Marking / Layout / Positioning
+Drawer 4 (Metrology & Inspection)	PartOf	Tool Cabinet A
+Drawer 4 (Metrology & Inspection)	StorageType	Drawer
+Drawer 4 (Metrology & Inspection)	StoresCategory	Measurement & Inspection
+Drawer 5 (Cutting Tools & Consumables)	PartOf	Tool Cabinet A
+Drawer 5 (Cutting Tools & Consumables)	StorageType	Drawer
+Drawer 5 (Cutting Tools & Consumables)	StoresCategory	Cutting / Machining Aids (tools & consumables)
+Drill Bit Set	HasFeature	chuck_or_collet
+Drill Bit Set	HasFeature	depth_stop_if_applicable
+Drill Bit Set	HasFeature	forward_reverse_control
+Drill Bit Set	HasFeature	variable_speed_trigger
+Drill Bit Set	HasProperty	generates_heat
+Drill Bit Set	HasProperty	noise_vibration
+Drill Bit Set	HasProperty	powered
+Drill Bit Set	HasProperty	variable_speed_capable
+Drill Bit Set	HasType	Twist drill
+Drill Bit Set	LocatedIn	Drawer 5 (Cutting Tools & Consumables)
+Drill Bit Set	MadeOf	High-speed steel or carbide
+Drill Bit Set	UsedFor	Drilling
+Electric Drill	HasFeature	depth_stop_if_applicable
+Electric Drill	HasFeature	forward_reverse_control
+Electric Drill	HasFeature	Replaceable chuck
+Electric Drill	HasFeature	replaceable_bits
+Electric Drill	HasFeature	variable_speed_trigger
+Electric Drill	HasProperty	noise_vibration
+Electric Drill	HasProperty	powered
+Electric Drill	HasProperty	requires_workpiece_clamping
+Electric Drill	HasProperty	variable_speed_capable
+Electric Drill	LocatedIn	Power Tool Rack C
+Electric Drill	UsedFor	Drilling
+Electric Drill	UsedWith	Twist drill bits
+Feeler Gauge	HasFeature	locking_mechanism
+Feeler Gauge	HasFeature	measurement_scale_or_dial
+Feeler Gauge	HasFeature	protective_case
+Feeler Gauge	HasFeature	Stacked leaf set
+Feeler Gauge	HasFeature	zeroing_function
+Feeler Gauge	HasProperty	low_force_measurement
+Feeler Gauge	HasProperty	precision_instrument
+Feeler Gauge	HasProperty	requires_calibration
+Feeler Gauge	HasProperty	sensitive_to_shock
+Feeler Gauge	LocatedIn	Drawer 4 (Metrology & Inspection)
+Feeler Gauge	MadeOf	Spring steel
+Feeler Gauge	Measures	Gap / clearance
+Feeler Gauge	UsedFor	Clearance adjustment and inspection
+File (Hand File)	HasFeature	deburr_edge_geometry
+File (Hand File)	HasFeature	handle_with_guard
+File (Hand File)	HasFeature	multiple_cut_patterns
+File (Hand File)	HasFeature	replaceable_blade_if_applicable
+File (Hand File)	HasProperty	cutting_edge_present
+File (Hand File)	HasProperty	portable
+File (Hand File)	HasProperty	removes_small_material
+File (Hand File)	HasProperty	requires_workpiece_secured
+File (Hand File)	HasType	Flat
+File (Hand File)	HasType	Round
+File (Hand File)	HasType	Triangular
+File (Hand File)	LocatedIn	Portable Toolbox B
+File (Hand File)	MadeOf	High-carbon steel
+File (Hand File)	UsedFor	Deburring
+File (Hand File)	UsedFor	Metal/plastic shaping
+Fixture & Clamping Shelf D	StorageType	Shelf
+Fixture & Clamping Shelf D	StoresCategory	Clamping & Fixtures
+Flathead Screwdriver	HasFeature	ergonomic_grip
+Flathead Screwdriver	HasFeature	hardened_tip_or_jaws
+Flathead Screwdriver	HasFeature	size_markings
+Flathead Screwdriver	HasFeature	Slotted tip
+Flathead Screwdriver	HasFeature	torque_feedback_if_applicable
+Flathead Screwdriver	HasPart	Grip handle
+Flathead Screwdriver	HasProperty	high_torque_transfer
+Flathead Screwdriver	HasProperty	non_powered
+Flathead Screwdriver	HasProperty	portable
+Flathead Screwdriver	HasProperty	repeatable_operation
+Flathead Screwdriver	LocatedIn	Drawer 1 (Assembly & Fastening)
+Flathead Screwdriver	MadeOf	Alloy steel shaft
+Flathead Screwdriver	UsedFor	Tightening/loosening slotted screws
+Hammer Drill	HasFeature	chuck_or_collet
+Hammer Drill	HasFeature	forward_reverse_control
+Hammer Drill	HasFeature	Hammering mechanism
+Hammer Drill	HasFeature	replaceable_bits
+Hammer Drill	HasFeature	variable_speed_trigger
+Hammer Drill	HasProperty	generates_heat
+Hammer Drill	HasProperty	powered
+Hammer Drill	HasProperty	requires_workpiece_clamping
+Hammer Drill	HasProperty	variable_speed_capable
+Hammer Drill	LocatedIn	Power Tool Rack C
+Hammer Drill	UsedFor	Drilling concrete/masonry
+head	relation	tail
+Height Gauge	HasFeature	fine_adjustment
+Height Gauge	HasFeature	measurement_scale_or_dial
+Height Gauge	HasFeature	protective_case
+Height Gauge	HasFeature	zeroing_function
+Height Gauge	HasProperty	high_repeatability
+Height Gauge	HasProperty	precision_instrument
+Height Gauge	HasProperty	requires_calibration
+Height Gauge	HasProperty	sensitive_to_shock
+Height Gauge	LocatedIn	Drawer 4 (Metrology & Inspection)
+Height Gauge	MadeOf	Stainless steel
+Height Gauge	Measures	Height
+Height Gauge	UsedFor	Workpiece height / layout reference measurement
+Height Gauge	UsedWith	Surface plate
+Hex Key Set (Allen Keys)	HasFeature	basic_handle
+Hex Key Set (Allen Keys)	HasFeature	durable_body
+Hex Key Set (Allen Keys)	HasFeature	simple_operation
+Hex Key Set (Allen Keys)	HasFeature	standardized_size_if_applicable
+Hex Key Set (Allen Keys)	HasProperty	general_purpose
+Hex Key Set (Allen Keys)	HasProperty	handheld
+Hex Key Set (Allen Keys)	HasProperty	requires_basic_safety
+Hex Key Set (Allen Keys)	HasProperty	shop_use
+Hex Key Set (Allen Keys)	HasType	Ball-end
+Hex Key Set (Allen Keys)	HasType	L-shape
+Hex Key Set (Allen Keys)	LocatedIn	Drawer 1 (Assembly & Fastening)
+Hex Key Set (Allen Keys)	MadeOf	Alloy steel
+Hex Key Set (Allen Keys)	UsedFor	Tightening/loosening hex socket screws
+Impact Drill	HasProperty	Electric
+Impact Drill	StoredIn	Power Tool Rack
+Impact Drill	UsedFor	Drilling holes
+Industrial Marker / Paint Pen	HasFeature	clip_or_holder
+Industrial Marker / Paint Pen	HasFeature	durable_tip
+Industrial Marker / Paint Pen	HasFeature	high_contrast_ink_or_point
+Industrial Marker / Paint Pen	HasFeature	Oil/water-resistant (common)
+Industrial Marker / Paint Pen	HasFeature	scratch_resistant_mark
+Industrial Marker / Paint Pen	HasProperty	fine_tip
+Industrial Marker / Paint Pen	HasProperty	handheld
+Industrial Marker / Paint Pen	HasProperty	high_visibility_mark
+Industrial Marker / Paint Pen	HasProperty	portable
+Industrial Marker / Paint Pen	LocatedIn	Drawer 3 (Marking & Layout)
+Industrial Marker / Paint Pen	UsedFor	Part identification and traceability marking
+Inside Micrometer	HasFeature	fine_adjustment
+Inside Micrometer	HasFeature	measurement_scale_or_dial
+Inside Micrometer	HasFeature	protective_case
+Inside Micrometer	HasFeature	zeroing_function
+Inside Micrometer	HasPart	Measuring head
+Inside Micrometer	HasProperty	high_precision
+Inside Micrometer	HasProperty	precision_instrument
+Inside Micrometer	HasProperty	requires_calibration
+Inside Micrometer	HasProperty	sensitive_to_shock
+Inside Micrometer	LocatedIn	Drawer 4 (Metrology & Inspection)
+Inside Micrometer	MadeOf	Alloy steel
+Inside Micrometer	Measures	Inside diameter
+Inside Micrometer	UsedFor	High-precision bore measurement
+Lever Dial Test Indicator	HasFeature	fine_adjustment
+Lever Dial Test Indicator	HasFeature	locking_mechanism
+Lever Dial Test Indicator	HasFeature	measurement_scale_or_dial
+Lever Dial Test Indicator	HasFeature	protective_case
+Lever Dial Test Indicator	HasPart	Lever probe tip
+Lever Dial Test Indicator	HasProperty	high_repeatability
+Lever Dial Test Indicator	HasProperty	low_force_measurement
+Lever Dial Test Indicator	HasProperty	precision_instrument
+Lever Dial Test Indicator	HasProperty	requires_calibration
+Lever Dial Test Indicator	LocatedIn	Drawer 4 (Metrology & Inspection)
+Lever Dial Test Indicator	Measures	Displacement (small)
+Lever Dial Test Indicator	UsedFor	Side-contact / tight-space measurement
+Locating Pin / Locating Block	HasFeature	basic_handle
+Locating Pin / Locating Block	HasFeature	durable_body
+Locating Pin / Locating Block	HasFeature	portable_form_factor
+Locating Pin / Locating Block	HasFeature	simple_operation
+Locating Pin / Locating Block	HasProperty	general_purpose
+Locating Pin / Locating Block	HasProperty	handheld
+Locating Pin / Locating Block	HasProperty	portable
+Locating Pin / Locating Block	HasProperty	requires_basic_safety
+Locating Pin / Locating Block	LocatedIn	Fixture & Clamping Shelf D
+Locating Pin / Locating Block	MadeOf	Hardened alloy steel
+Locating Pin / Locating Block	UsedFor	Repeatable setup consistency
+Locating Pin / Locating Block	UsedFor	Workpiece locating
+Machine Vise	HasFeature	adjustable_jaws
+Machine Vise	HasFeature	hardened_jaw_inserts
+Machine Vise	HasFeature	parallel_jaw_alignment
+Machine Vise	HasFeature	rigid_body_for_alignment
+Machine Vise	HasFeature	swivel_base_if_applicable
+Machine Vise	HasFeature	threaded_spindle
+Machine Vise	HasProperty	adjustable_range
+Machine Vise	HasProperty	applies_clamping_force
+Machine Vise	HasProperty	high_stiffness
+Machine Vise	HasProperty	high_stiffness_for_compression
+Machine Vise	HasProperty	stable_base
+Machine Vise	LocatedIn	Fixture & Clamping Shelf D
+Machine Vise	MadeOf	Alloy steel or cast steel
+Machine Vise	UsedFor	holding_parts_for_press_fit_setup
+Machine Vise	UsedFor	Machine tool workholding
+Machine Vise	UsedFor	press_fit_operations_with_alignment
+Machine Vise	UsedWith	Milling machine / machining center
+Magnetic Base	HasFeature	basic_handle
+Magnetic Base	HasFeature	durable_body
+Magnetic Base	HasFeature	Magnetic on/off switch
+Magnetic Base	HasFeature	portable_form_factor
+Magnetic Base	HasFeature	standardized_size_if_applicable
+Magnetic Base	HasPart	Articulated arm
+Magnetic Base	HasProperty	general_purpose
+Magnetic Base	HasProperty	handheld
+Magnetic Base	HasProperty	portable
+Magnetic Base	HasProperty	shop_use
+Magnetic Base	LocatedIn	Drawer 4 (Metrology & Inspection)
+Magnetic Base	MadeOf	Steel
+Magnetic Base	UsedFor	Holding dial indicators
+Magnetic Base	UsedWith	Dial Indicator
+Multimeter	HasFeature	basic_handle
+Multimeter	HasFeature	Digital display (common)
+Multimeter	HasFeature	durable_body
+Multimeter	HasFeature	portable_form_factor
+Multimeter	HasFeature	range_selection
+Multimeter	HasProperty	handheld
+Multimeter	HasProperty	portable
+Multimeter	HasProperty	requires_basic_safety
+Multimeter	HasProperty	shop_use
+Multimeter	HasUnit	A
+Multimeter	HasUnit	V
+Multimeter	HasUnit	Ω
+Multimeter	LocatedIn	Drawer 2 (Electrical Maintenance)
+Multimeter	SafetyNote	Follow range and insulation safety for high voltage
+Multimeter	UsedFor	Current measurement
+Multimeter	UsedFor	Resistance measurement
+Multimeter	UsedFor	Voltage measurement
+Needle-Nose Pliers	HasFeature	compound_leverage
+Needle-Nose Pliers	HasFeature	locking_mechanism_if_applicable
+Needle-Nose Pliers	HasFeature	replaceable_blades_if_applicable
+Needle-Nose Pliers	HasFeature	spring_return_if_applicable
+Needle-Nose Pliers	HasProperty	cutting_edge_present
+Needle-Nose Pliers	HasProperty	handheld
+Needle-Nose Pliers	HasProperty	high_grip_force
+Needle-Nose Pliers	HasProperty	portable
+Needle-Nose Pliers	LocatedIn	Drawer 1 (Assembly & Fastening)
+Needle-Nose Pliers	MadeOf	Alloy steel
+Needle-Nose Pliers	UsedFor	Gripping/bending in tight spaces
+Open-End Wrench	HasFeature	ergonomic_grip
+Open-End Wrench	HasFeature	Fixed jaw size
+Open-End Wrench	HasFeature	hardened_tip_or_jaws
+Open-End Wrench	HasFeature	size_markings
+Open-End Wrench	HasFeature	torque_feedback_if_applicable
+Open-End Wrench	HasProperty	handheld
+Open-End Wrench	HasProperty	high_torque_transfer
+Open-End Wrench	HasProperty	non_powered
+Open-End Wrench	HasProperty	requires_correct_size_fit
+Open-End Wrench	LocatedIn	Drawer 1 (Assembly & Fastening)
+Open-End Wrench	MadeOf	Alloy steel
+Open-End Wrench	UsedFor	Tightening/loosening hex nuts and bolts
+Outside Micrometer	HasFeature	fine_adjustment
+Outside Micrometer	HasFeature	fine_resolution
+Outside Micrometer	HasFeature	locking_mechanism
+Outside Micrometer	HasFeature	measurement_scale_or_dial
+Outside Micrometer	HasPart	Anvil
+Outside Micrometer	HasPart	Spindle
+Outside Micrometer	HasProperty	high_precision
+Outside Micrometer	HasProperty	high_repeatability
+Outside Micrometer	HasProperty	low_force_measurement
+Outside Micrometer	HasProperty	precision_instrument
+Outside Micrometer	LocatedIn	Drawer 4 (Metrology & Inspection)
+Outside Micrometer	MadeOf	Alloy steel
+Outside Micrometer	Measures	Outside diameter
+Outside Micrometer	UsedFor	High-precision dimensional measurement
+Phillips Screwdriver	HasFeature	ergonomic_grip
+Phillips Screwdriver	HasFeature	non_slip_handle
+Phillips Screwdriver	HasFeature	Phillips tip
+Phillips Screwdriver	HasFeature	size_markings
+Phillips Screwdriver	HasFeature	torque_feedback_if_applicable
+Phillips Screwdriver	HasPart	Insulated grip (often plastic/rubber)
+Phillips Screwdriver	HasProperty	handheld
+Phillips Screwdriver	HasProperty	portable
+Phillips Screwdriver	HasProperty	repeatable_operation
+Phillips Screwdriver	HasProperty	requires_correct_size_fit
+Phillips Screwdriver	LocatedIn	Drawer 1 (Assembly & Fastening)
+Phillips Screwdriver	MadeOf	Alloy steel shaft
+Phillips Screwdriver	UsedFor	Tightening/loosening Phillips screws
+Pin Gauge Set	HasFeature	fine_adjustment
+Pin Gauge Set	HasFeature	locking_mechanism
+Pin Gauge Set	HasFeature	protective_case
+Pin Gauge Set	HasFeature	Set of nominal diameters
+Pin Gauge Set	HasFeature	zeroing_function
+Pin Gauge Set	HasProperty	high_repeatability
+Pin Gauge Set	HasProperty	low_force_measurement
+Pin Gauge Set	HasProperty	requires_calibration
+Pin Gauge Set	HasProperty	sensitive_to_shock
+Pin Gauge Set	LocatedIn	Drawer 4 (Metrology & Inspection)
+Pin Gauge Set	MadeOf	Carbide or alloy steel
+Pin Gauge Set	Measures	Hole diameter (GO/NO-GO)
+Pin Gauge Set	UsedFor	GO/NO-GO hole inspection
+Polisher	HasFeature	aux_handle
+Polisher	HasFeature	guard
+Polisher	HasFeature	speed_control_if_applicable
+Polisher	HasFeature	spindle_lock
+Polisher	HasProperty	generates_dust
+Polisher	HasProperty	high_speed_rotation
+Polisher	HasProperty	requires_guarding
+Polisher	HasProperty	sparks_possible
+Polisher	LocatedIn	Power Tool Rack C
+Polisher	UsedFor	Surface polishing
+Polisher	UsedWith	Polishing pad / wheel
+Portable Toolbox B	StorageType	Toolbox
+Portable Toolbox B	StoresCategory	Handy / Portable Hand Tools
+Power Tool Rack C	StorageType	Rack
+Power Tool Rack C	StoresCategory	Power Tools
+Precision Screwdriver	HasProperty	Delicate
+Precision Screwdriver	UsedFor	Electronics
+Precision Screwdriver Set	HasFeature	ergonomic_grip
+Precision Screwdriver Set	HasFeature	fine_tip_control
+Precision Screwdriver Set	HasFeature	non_slip_handle
+Precision Screwdriver Set	HasFeature	size_markings
+Precision Screwdriver Set	HasFeature	small_bit_assortment
+Precision Screwdriver Set	HasFeature	torque_feedback_if_applicable
+Precision Screwdriver Set	HasPart	Multiple bits
+Precision Screwdriver Set	HasProperty	handheld
+Precision Screwdriver Set	HasProperty	high_torque_transfer
+Precision Screwdriver Set	HasProperty	non_powered
+Precision Screwdriver Set	HasProperty	portable
+Precision Screwdriver Set	HasProperty	suited_for_electronics_work
+Precision Screwdriver Set	LocatedIn	Drawer 1 (Assembly & Fastening)
+Precision Screwdriver Set	UsedFor	electronics_screw_fastening
+Precision Screwdriver Set	UsedFor	low_torque_screwdriving
+Precision Screwdriver Set	UsedFor	Small screw assembly
+Precision Screwdriver Set	UsedFor	small_fastener_assembly
+Precision Screwdriver Set	UsedWith	Electronics/instrument assembly
+Quick Clamp (F-Clamp)	HasFeature	adjustable_jaws
+Quick Clamp (F-Clamp)	HasFeature	Quick locking mechanism
+Quick Clamp (F-Clamp)	HasFeature	quick_release_for_fast_setup
+Quick Clamp (F-Clamp)	HasFeature	replaceable_pads
+Quick Clamp (F-Clamp)	HasFeature	swivel_base_if_applicable
+Quick Clamp (F-Clamp)	HasFeature	threaded_spindle
+Quick Clamp (F-Clamp)	HasProperty	adjustable_range
+Quick Clamp (F-Clamp)	HasProperty	applies_clamping_force
+Quick Clamp (F-Clamp)	HasProperty	bench_mounted_or_portable
+Quick Clamp (F-Clamp)	HasProperty	high_stiffness
+Quick Clamp (F-Clamp)	HasProperty	moderate_clamping_force
+Quick Clamp (F-Clamp)	LocatedIn	Fixture & Clamping Shelf D
+Quick Clamp (F-Clamp)	UsedFor	Fast clamping
+Quick Clamp (F-Clamp)	UsedFor	holding_heat_shrink_tubing_in_place_before_heating
+Quick Clamp (F-Clamp)	UsedFor	temporary_compression_for_assembly
+Scriber	HasFeature	clip_or_holder
+Scriber	HasFeature	durable_tip
+Scriber	HasFeature	high_contrast_ink_or_point
+Scriber	HasFeature	scratch_resistant_mark
+Scriber	HasProperty	fine_tip
+Scriber	HasProperty	handheld
+Scriber	HasProperty	high_visibility_mark
+Scriber	HasProperty	portable
+Scriber	LocatedIn	Drawer 3 (Marking & Layout)
+Scriber	MadeOf	Carbide tip or hardened steel tip
+Scriber	UsedFor	Scribing layout lines on metal surfaces
+Sledgehammer	HasFeature	balanced_weight
+Sledgehammer	HasFeature	impact_head
+Sledgehammer	HasFeature	lanyard_hole_if_applicable
+Sledgehammer	HasFeature	replaceable_face_if_applicable
+Sledgehammer	HasProperty	Durable
+Sledgehammer	HasProperty	handheld
+Sledgehammer	HasProperty	Heavy
+Sledgehammer	HasProperty	high_inertia
+Sledgehammer	HasProperty	impact_loading
+Sledgehammer	HasProperty	noise_possible
+Sledgehammer	LocatedIn	Drawer 1 (Assembly & Fastening)
+Sledgehammer	LocatedIn	Drawer 1 (Assembly Zone)
+Sledgehammer	UsedFor	Demolition
+Sledgehammer	UsedFor	Heavy impact
+Sledgehammer	UsedFor	Smashing
+Snap Ring Pliers	HasFeature	compound_leverage
+Snap Ring Pliers	HasFeature	locking_mechanism_if_applicable
+Snap Ring Pliers	HasFeature	replaceable_blades_if_applicable
+Snap Ring Pliers	HasFeature	spring_return_if_applicable
+Snap Ring Pliers	HasProperty	cutting_edge_present
+Snap Ring Pliers	HasProperty	handheld
+Snap Ring Pliers	HasProperty	high_grip_force
+Snap Ring Pliers	HasProperty	portable
+Snap Ring Pliers	HasType	External
+Snap Ring Pliers	HasType	Internal
+Snap Ring Pliers	LocatedIn	Drawer 1 (Assembly & Fastening)
+Snap Ring Pliers	MadeOf	Alloy steel
+Snap Ring Pliers	UsedFor	Installing/removing snap rings (circlips)
+Socket Wrench Set (Ratchet)	HasFeature	ergonomic_grip
+Socket Wrench Set (Ratchet)	HasFeature	hardened_tip_or_jaws
+Socket Wrench Set (Ratchet)	HasFeature	non_slip_handle
+Socket Wrench Set (Ratchet)	HasFeature	Quick reversing ratchet
+Socket Wrench Set (Ratchet)	HasFeature	torque_feedback_if_applicable
+Socket Wrench Set (Ratchet)	HasPart	Ratchet handle
+Socket Wrench Set (Ratchet)	HasPart	Sockets
+Socket Wrench Set (Ratchet)	HasProperty	handheld
+Socket Wrench Set (Ratchet)	HasProperty	high_torque_transfer
+Socket Wrench Set (Ratchet)	HasProperty	non_powered
+Socket Wrench Set (Ratchet)	HasProperty	portable
+Socket Wrench Set (Ratchet)	LocatedIn	Drawer 1 (Assembly & Fastening)
+Socket Wrench Set (Ratchet)	MadeOf	Alloy steel
+Socket Wrench Set (Ratchet)	UsedFor	Tightening/loosening nuts and bolts
+Spirit Level	HasFeature	durable_body
+Spirit Level	HasFeature	portable_form_factor
+Spirit Level	HasFeature	simple_operation
+Spirit Level	HasFeature	standardized_size_if_applicable
+Spirit Level	HasPart	Bubble vial
+Spirit Level	HasProperty	handheld
+Spirit Level	HasProperty	portable
+Spirit Level	HasProperty	requires_basic_safety
+Spirit Level	HasProperty	shop_use
+Spirit Level	LocatedIn	Drawer 4 (Metrology & Inspection)
+Spirit Level	MadeOf	Aluminum alloy or cast iron
+Spirit Level	Measures	Level / tilt angle
+Spirit Level	UsedFor	Machine leveling
+Steel Ruler	HasFeature	basic_handle
+Steel Ruler	HasFeature	durable_body
+Steel Ruler	HasFeature	Graduation marks
+Steel Ruler	HasFeature	simple_operation
+Steel Ruler	HasFeature	standardized_size_if_applicable
+Steel Ruler	HasProperty	general_purpose
+Steel Ruler	HasProperty	handheld
+Steel Ruler	HasProperty	requires_basic_safety
+Steel Ruler	HasProperty	shop_use
+Steel Ruler	LocatedIn	Drawer 4 (Metrology & Inspection)
+Steel Ruler	MadeOf	Stainless steel
+Steel Ruler	UsedFor	Linear length measurement
+Surface Gauge (Scribing Stand)	HasFeature	fine_adjustment
+Surface Gauge (Scribing Stand)	HasFeature	measurement_scale_or_dial
+Surface Gauge (Scribing Stand)	HasFeature	protective_case
+Surface Gauge (Scribing Stand)	HasFeature	zeroing_function
+Surface Gauge (Scribing Stand)	HasPart	Column
+Surface Gauge (Scribing Stand)	HasPart	Scriber holder
+Surface Gauge (Scribing Stand)	HasProperty	high_repeatability
+Surface Gauge (Scribing Stand)	HasProperty	precision_instrument
+Surface Gauge (Scribing Stand)	HasProperty	requires_calibration
+Surface Gauge (Scribing Stand)	HasProperty	sensitive_to_shock
+Surface Gauge (Scribing Stand)	LocatedIn	Drawer 3 (Marking & Layout)
+Surface Gauge (Scribing Stand)	UsedFor	Layout marking and positioning
+Surface Gauge (Scribing Stand)	UsedWith	Surface plate
+Tap	HasFeature	chip_relief_geometry
+Tap	HasFeature	cutting_flutes
+Tap	HasFeature	size_markings
+Tap	HasFeature	thread_profile_control
+Tap	HasProperty	chip_generating
+Tap	HasProperty	high_hardness
+Tap	HasProperty	requires_lubrication
+Tap	HasProperty	wear_prone_cutting_edges
+Tap	LocatedIn	Drawer 5 (Cutting Tools & Consumables)
+Tap	MadeOf	High-speed steel
+Tap	UsedFor	Internal thread cutting (tapping)
+Tap	UsedWith	Tap wrench
+Tape Measure	HasFeature	chip_relief_geometry
+Tape Measure	HasFeature	cutting_flutes
+Tape Measure	HasFeature	size_markings
+Tape Measure	HasFeature	thread_profile_control
+Tape Measure	HasPart	Return spring
+Tape Measure	HasProperty	chip_generating
+Tape Measure	HasProperty	high_hardness
+Tape Measure	HasProperty	requires_lubrication
+Tape Measure	HasProperty	wear_prone_cutting_edges
+Tape Measure	LocatedIn	Drawer 4 (Metrology & Inspection)
+Tape Measure	MadeOf	Spring steel tape
+Tape Measure	UsedFor	Long-distance length measurement
+Thread Pitch Gauge	HasFeature	fine_adjustment
+Thread Pitch Gauge	HasFeature	measurement_scale_or_dial
+Thread Pitch Gauge	HasFeature	protective_case
+Thread Pitch Gauge	HasFeature	zeroing_function
+Thread Pitch Gauge	HasProperty	high_repeatability
+Thread Pitch Gauge	HasProperty	precision_instrument
+Thread Pitch Gauge	HasProperty	requires_calibration
+Thread Pitch Gauge	HasProperty	sensitive_to_shock
+Thread Pitch Gauge	LocatedIn	Drawer 4 (Metrology & Inspection)
+Thread Pitch Gauge	MadeOf	Alloy steel
+Thread Pitch Gauge	Measures	Thread profile / pitch match
+Thread Pitch Gauge	UsedFor	Thread identification and inspection
+Tool Cabinet A	StorageType	ToolCabinet
+Torque Wrench	HasFeature	adjustable_torque_setting
+Torque Wrench	HasFeature	click_or_digital_feedback
+Torque Wrench	HasFeature	ergonomic_grip
+Torque Wrench	HasFeature	Preset torque / click feedback
+Torque Wrench	HasFeature	torque_feedback_if_applicable
+Torque Wrench	HasFeature	torque_scale_or_setting
+Torque Wrench	HasProperty	handheld
+Torque Wrench	HasProperty	high_torque_transfer
+Torque Wrench	HasProperty	non_powered
+Torque Wrench	HasProperty	not_for_small_electronics_screws
+Torque Wrench	HasProperty	Precision instrument
+Torque Wrench	HasProperty	Sensitive
+Torque Wrench	HasProperty	torque_calibrated
+Torque Wrench	HasUnit	N·m
+Torque Wrench	LocatedIn	Cabinet B (Precision Tools)
+Torque Wrench	LocatedIn	Drawer 1 (Assembly & Fastening)
+Torque Wrench	MadeOf	Alloy steel
+Torque Wrench	Measures	Torque
+Torque Wrench	NotUsedFor	Impact
+Torque Wrench	NotUsedFor	Striking
+Torque Wrench	SafetyNote	use_correct_range; avoid_over_torque_on_small_fasteners
+Torque Wrench	UsedFor	Controlled torque tightening
+Torque Wrench	UsedFor	controlled_torque_application
+Torque Wrench	UsedFor	Tightening bolts
+Torque Wrench	UsedFor	torque_verification
+V-Block	HasFeature	adjustable_jaws
+V-Block	HasFeature	replaceable_pads
+V-Block	HasFeature	swivel_base_if_applicable
+V-Block	HasFeature	threaded_spindle
+V-Block	HasProperty	adjustable_range
+V-Block	HasProperty	bench_mounted_or_portable
+V-Block	HasProperty	high_stiffness
+V-Block	HasProperty	stable_base
+V-Block	LocatedIn	Fixture & Clamping Shelf D
+V-Block	MadeOf	Hardened alloy steel
+V-Block	UsedFor	Cylindrical workpiece locating
+V-Block	UsedFor	Support for inspection/layout
+Vernier Caliper	HasFeature	fine_adjustment
+Vernier Caliper	HasFeature	measurement_scale_or_dial
+Vernier Caliper	HasFeature	protective_case
+Vernier Caliper	HasFeature	zeroing_function
+Vernier Caliper	HasPart	Vernier scale
+Vernier Caliper	HasProperty	high_precision
+Vernier Caliper	HasProperty	precision_instrument
+Vernier Caliper	HasProperty	requires_calibration
+Vernier Caliper	HasProperty	sensitive_to_shock
+Vernier Caliper	LocatedIn	Drawer 4 (Metrology & Inspection)
+Vernier Caliper	MadeOf	Stainless steel
+Vernier Caliper	UsedFor	Depth measurement
+Vernier Caliper	UsedFor	Inside diameter measurement
+Vernier Caliper	UsedFor	Outside diameter measurement
+Wire Stripper	HasFeature	Adjustable stripping gauge
+Wire Stripper	HasFeature	clean_conductor_exposure
+Wire Stripper	HasFeature	length_stop_if_applicable
+Wire Stripper	HasFeature	precise_strip_length_control
+Wire Stripper	HasFeature	precision_jaws_or_notches
+Wire Stripper	HasFeature	ratcheting_mechanism_if_applicable
+Wire Stripper	HasFeature	spring_return_if_applicable
+Wire Stripper	HasProperty	handheld
+Wire Stripper	HasProperty	portable
+Wire Stripper	HasProperty	repeatable_operation
+Wire Stripper	HasProperty	requires_de_energized_circuit
+Wire Stripper	HasProperty	supports_fine_gauge_wires_if_applicable
+Wire Stripper	LocatedIn	Drawer 2 (Electrical Maintenance)
+Wire Stripper	MadeOf	Alloy steel
+Wire Stripper	UsedFor	pcb_wiring_preparation
+Wire Stripper	UsedFor	preparing_wires_for_crimp_or_solder
+Wire Stripper	UsedFor	Removing wire insulation
+Wire Stripper	UsedFor	removing_insulation_for_terminal_attachment
+Hammer Drill	Type	Power Tool
+Hammer Drill	UsedFor	Drilling into concrete and masonry
+Hammer Drill	HasProperty	High power impact
+Needle-Nose Pliers	UsedFor	Working in tight spaces
+Needle-Nose Pliers	UsedFor	Gripping and bending small parts
+Needle-Nose Pliers	HasFeature	Long narrow jaws
+Quick Clamp (F-Clamp)	HasProperty	Fast operation
+Quick Clamp (F-Clamp)	UsedFor	Rapid clamping
+Quick Clamp (F-Clamp)	HasFeature	Quick-release trigger
+C-Clamp	UsedFor	Heavy duty compression
+C-Clamp	HasProperty	High clamping force
+C-Clamp	UsedFor	Secure hold for heavy assembly
+Vernier Caliper	UsedFor	Measuring depth via depth probe
+Vernier Caliper	UsedFor	Measuring inside diameter
+Vernier Caliper	HasFeature	All-in-one measurement (Inside, Outside, Depth)
+Hex Key Set (Allen Keys)	UsedFor	Tightening hex socket screws
+Hex Key Set (Allen Keys)	HasFeature	L-shaped
+C-Clamp	UsedFor	Temporary clamping and compression
+C-Clamp	UsedFor	Heavy duty assembly
+C-Clamp	HasProperty	Strong grip
+Vernier Caliper	UsedFor	Measuring inside diameter and depth
+Vernier Caliper	HasFeature	Depth probe
+Inside Micrometer	UsedFor	Precision inside diameter measurement only
+Bench Vise	HasProperty	Stationary
+Bench Vise	HasProperty	Fixed to workbench
+Bench Vise	UsedFor	Holding workpiece securely
+Adjustable Wrench	UsedFor	Tightening bolts of unknown size
+Adjustable Wrench	HasFeature	Adjustable jaw for multiple sizes
+Wire Stripper	HasProperty	Requires de-energized circuit
+Angle Grinder	HasFeature	High-speed rotating disc
+Steel Ruler	UsedFor	Basic length measurement
+Vernier Caliper	HasProperty	Precision measuring instrument
+Angle Grinder	UsedFor	Cutting metal with high-speed rotating disc
+Angle Grinder	HasPart	Cut-off Wheel / Grinding Disc
+Bench Vise	HasProperty	Stationary tool for compression
+Vernier Caliper	UsedFor	Measure depth accurately
+Wire Stripper	UsedFor	Handheld tool for removing insulation
+Depth Gauge	UsedFor	Specialized depth measurement
+Bench Vise	LocatedIn	Mounted permanently on workbench
+Bench Vise	UsedFor	Holding workpiece securely on workbench
+Wire Stripper	SafetyNote	Requires de-energized circuit before use
+Wire Stripper	HasProperty	Non-conductive handles for de-energized circuits
+Vernier Caliper	MadeOf	Hardened stainless steel for high precision
+Vernier Caliper	HasFeature	Premium stainless steel construction
+C-Clamp	UsedFor	Temporary clamping and compression
+C-Clamp	HasFeature	Screw mechanism for high pressure
+Quick Clamp	UsedFor	Fast one-handed clamping
+Vernier Caliper	HasFeature	Depth probe for accurate depth measurement
+Lever Dial Test Indicator	UsedFor	Side-contact measurement in tight spaces
+Lever Dial Test Indicator	HasProperty	Best for tight spaces and side contact
+Angle Grinder	HasPart	Grinding Wheel
+Angle Grinder	HasPart	Cut-off Wheel
+Angle Grinder	UsedWith	Grinding Disc
+Vernier Caliper	MadeOf	Stainless steel precision instrument
+Steel Ruler	MadeOf	Stainless steel basic tool
+Wire Stripper	UsedFor	Requires de-energized circuit
+Wire Stripper	SafetyNote	Always verify de-energized circuit before stripping
+Sledgehammer	UsedFor	Heavy demolition and breaking concrete walls
+Sledgehammer	HasFeature	Double-faced forged steel head
+Sledgehammer	MadeOf	Heavy hardened steel for maximum impact
+Sledgehammer	HasProperty	Long handle for high-leverage swinging
+Sledgehammer	SafetyNote	Wear eye protection and steel-toed boots
+
+Rotary Hammer	UsedFor	Drilling into concrete and masonry chipping
+Rotary Hammer	HasFeature	SDS-Plus or SDS-Max chuck system
+Rotary Hammer	HasMode	Hammer-only mode for breaking tiles and brick
+Rotary Hammer	UsedWith	Masonry drill bits and scaling chisels
+Rotary Hammer	HasProperty	High torque and impact energy
+
+Demolition Hammer	UsedFor	Breaking up thick concrete floors and walls
+Demolition Hammer	HasFeature	High impact joules for heavy destruction
+Demolition Hammer	UsedWith	Bull point or flat chisels
+Demolition Hammer	HasProperty	Heavy-duty tool specifically for breaking
+Demolition Hammer	SafetyNote	Requires ear protection due to high noise levels
+
+Masonry Chisel	UsedFor	Scoring bricks and breaking small masonry chunks
+Masonry Chisel	HasFeature	Hand guard to protect against missed strikes
+Masonry Chisel	UsedWith	Club hammer or sledgehammer
+Masonry Chisel	MadeOf	Heat-treated carbon steel
+
+Reciprocating Saw	UsedFor	Cutting through wall studs, nails, and pipes
+Reciprocating Saw	HasFeature	Reciprocating blade action for aggressive cutting
+Reciprocating Saw	UsedWith	Demolition blades with embedded carbide
+Reciprocating Saw	UsedFor	Rapid demolition of drywall and timber frames
+
+Wrecking Bar	UsedFor	Prying apart joined lumber and removing heavy nails
+Wrecking Bar	HasFeature	Gooseneck shape for maximum leverage prying
+Wrecking Bar	MadeOf	Hexagonal steel bar for strength
+Wrecking Bar	HasProperty	High durability for prying and striking
+
+Club Hammer	UsedFor	Driving chisels and light demolition work
+Club Hammer	HasFeature	Short handle for controlled heavy strikes
+Club Hammer	UsedWith	Masonry chisels and star drills

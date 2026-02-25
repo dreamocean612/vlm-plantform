@@ -1,0 +1,4 @@
+action	description	params	keywords
+move_to	Used for navigation, walking, guiding, or going to a specific location.	location_name	navigate guide go walk move location destination station point route
+pick_up	Used for grabbing, holding, fetching, carrying, or taking an object/tool.	item_name	pick fetch grab hold carry tool object material bring
+detect_defect	Used for defect inspection or quality checking on an object.	target_name	detect inspect check defect quality issue flaw crack scratch damage 检测 检查 缺陷 瑕疵 问题
